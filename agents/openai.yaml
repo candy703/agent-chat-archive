@@ -1,0 +1,4 @@
+interface:
+  display_name: "本地对话归档"
+  short_description: "备份和恢复 Codex 与 Antigravity 的本地对话及工作文件"
+  default_prompt: "用 $agent-chat-archive 盘点本机非项目会话，列出可备份目录、归属疑点和预计可清理空间。"
