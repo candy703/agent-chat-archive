@@ -2,6 +2,16 @@
 
 在 Codex 和 Google Antigravity 中盘点本机对话，把正文和独立工作文件备份到私有存储，验证后归档。支持中文指令、Google Drive 连接器和 rclone。适合整理旧会话、释放磁盘空间及找回工作文件。
 
+## 一键复制提示词
+
+将下面整段内容复制到 Codex 或 Google Antigravity 的新对话中。
+
+```text
+帮我安装并使用这个对话归档 Skill：https://github.com/candy703/agent-chat-archive
+
+适用于 Codex 和 Antigravity。请先盘点本机所有非项目对话，排除当前会话，生成每条对话的简介并统计可释放的磁盘空间。经我确认后，将对话正文及相关工作文件备份到 Google Drive，维护可检索的云端索引，校验备份完整性后归档对话并清理本地文件，确保后续可以恢复。全程使用后台 API 或代码操作，不使用网页自动化。
+```
+
 ## 安装
 
 需要 Git 和 Python 3.11 或更高版本。按使用的宿主选择安装位置，重启宿主或刷新技能列表。
