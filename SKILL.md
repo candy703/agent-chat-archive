@@ -32,7 +32,7 @@ python scripts/archive.py verify "<备份目录>"
 
 默认只生成正文、单条索引与清单。只在授权包含文件时用 `--files`。Codex 仅接受独立日期目录，根路径可用 `--base` 指定。Antigravity 仅选择该 ID 的 brain 产物，`--native` 额外保存单会话 SQLite 一致性快照，可能含工具数据。旧格式、搜索索引缺失、正文不全时按 [平台说明](references/platforms.md) 处理。核对消息首尾与附件提示。确认为空时才用 `--empty`。
 
-优先用已授权的后台 API、连接器或 rclone。按 [传输与恢复](references/transfer.md) 试跑、上传、验证远端并回读私有云端索引。链接、大小、SHA-256 和原路径应能定位同一份备份。测试恢复成功后再扩大范围。私有内容应远离公开代码库、日志和共享链接。
+优先用已授权的后台 API、连接器、`gdrive` CLI 或 `rclone`。按 [传输与恢复](references/transfer.md) 试跑、上传、验证远端并回读私有云端索引。链接、大小、SHA-256 和原路径应能定位同一份备份。大体积分卷在上行较慢或连接器易超时时，调小 `--part-mib`（如 16–32）或改用 `gdrive` / `rclone` 断点续传；按文件粒度持久化校验回执，支持中断后跨会话或跨宿主（Codex ↔ Antigravity）续传，不重复打包。测试恢复成功后再扩大范围。私有内容应远离公开代码库、日志和共享链接。
 
 ## 3. 原生归档与清理
 

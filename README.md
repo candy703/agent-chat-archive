@@ -1,6 +1,6 @@
 # Agent Chat Archive
 
-在 Codex 和 Google Antigravity 中盘点本机对话，把正文和独立工作文件备份到私有存储，验证后归档。支持中文指令、Google Drive 连接器和 rclone。适合整理旧会话、释放磁盘空间及找回工作文件。
+在 Codex 和 Google Antigravity 中盘点本机对话，把正文和独立工作文件备份到私有存储，验证后归档。支持中文指令、Google Drive 连接器、`gdrive` CLI 和 rclone。适合整理旧会话、释放磁盘空间及找回工作文件。
 
 ## 一键复制提示词
 
